@@ -21,7 +21,7 @@ flowchart TD
     H --> J["Validação científica, editorial e visual"]
     I --> J
     J -- Ajustes --> F
-    J -- Aprovado --> K["Atualizar pasta ep_NN e README principal"]
+    J -- Aprovado --> K["Atualizar pasta EPNN e README principal"]
     K --> L["Master: verificar links e consolidar padrão"]
 ```
 
@@ -33,10 +33,11 @@ não editar o vídeo ou suas informações no YouTube sem autorização explíci
 
 ## Arquivos de referência
 
+- [Instruções para agentes](AGENTS.md): ponto de entrada para o trabalho editorial.
 - [Skill editorial](SKILL.md): regras normativas.
 - [Template do PDF](template/README.md): composição, formato, código e validação.
 - [Modelo visual (PDF)](template/Modelo_Pensamentos_Aleatorios.pdf): demonstração do leiaute, não um episódio.
-- [EP 01](../ep_01/): precedente editorial efetivamente publicado.
+- [EP 01](../EP01/): precedente editorial efetivamente publicado.
 
 O README principal é um catálogo público, não um backlog: uma linha por episódio,
 links para o vídeo e PDF e a seção Sobre o autor. Não criar pastas públicas de

@@ -1,6 +1,6 @@
 # Template editorial do PDF
 
-O modelo visual reproduz o padrão do [EP 01](../../ep_01/Pensamentos_Aleatorios_EP01.pdf):
+O modelo visual reproduz o padrão do [EP 01](../../EP01/Pensamentos_Aleatorios_EP01.pdf):
 A4 vertical; margens laterais de 48 pt; cabeçalho com régua fina,
 identificação da série e timestamp do capítulo; numeração centralizada no
 rodapé, inclusive na capa. O leiaute foi reconstruído a partir do PDF publicado,
@@ -34,7 +34,7 @@ somente após validação editorial.
 ```bash
 python -m pip install -r agents/template/requirements.txt
 python agents/template/render.py agents/template/modelo.json agents/template/Modelo_Pensamentos_Aleatorios.pdf --modelo
-python agents/template/render.py ep_02/documento.json ep_02/Pensamentos_Aleatorios_EP02.pdf
+python agents/template/render.py EP02/documento.json EP02/Pensamentos_Aleatorios_EP02.pdf
 ```
 
 O modo `--modelo` é exclusivamente uma demonstração: usa campos editoriais em vez

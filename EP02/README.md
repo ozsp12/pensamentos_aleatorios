@@ -67,9 +67,9 @@ O PDF contém 18 registros de revisão, com os trechos da transcrição, timesta
 A partir da raiz do repositório:
 
 ```bash
-python -m pip install -r agents/template/requirements.txt -r ep_02/requirements.txt
-python ep_02/figures.py
-python agents/template/render.py ep_02/documento.json ep_02/Pensamentos_Aleatorios_EP02.pdf
+python -m pip install -r agents/template/requirements.txt -r EP02/requirements.txt
+python EP02/figures.py
+python agents/template/render.py EP02/documento.json EP02/Pensamentos_Aleatorios_EP02.pdf
 ```
 
 Requer as fontes DejaVu Sans e DejaVu Serif; consulte as [instruções do template](../agents/template/README.md). As figuras são diagramas conceituais originais, não gráficos de dados empíricos.
