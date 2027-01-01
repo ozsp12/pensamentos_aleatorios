@@ -11,7 +11,7 @@ Série de Osvaldo L. Santos-Pereira sobre ciência, educação, tecnologia, soci
 | 01 | [Educação, inteligência artificial e o futuro do trabalho intelectual](EP01/) | [Ler](EP01/Pensamentos_Aleatorios_EP01.pdf) | [YouTube](https://www.youtube.com/watch?v=Aknie9kl1-Y) |
 | 02 | [IA e o futuro do trabalho, da ciência e da educação](EP02/) | [Ler](EP02/Pensamentos_Aleatorios_EP02.pdf) | [YouTube](https://www.youtube.com/watch?v=0QkRYJ5Awbc) |
 
-[Diretrizes editoriais](agents/README.md).
+[Diretrizes editoriais](agents/README.md) · [Imagens, animações e áudio](assets/)
 
 ## Sobre o autor
 
