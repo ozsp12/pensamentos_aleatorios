@@ -1,0 +1,29 @@
+{
+  "episodio": 0,
+  "titulo": "Título do episódio",
+  "edicao": "Modelo editorial — não corresponde a um episódio",
+  "video": "",
+  "transcricao_fonte": "",
+  "figura_capa": "",
+  "resumo": "Síntese dos assuntos efetivamente tratados, desenvolvida a partir da transcrição e da pesquisa bibliográfica. Indicar o problema central, os principais argumentos e as limitações da evidência.",
+  "capitulos": [
+    {
+      "titulo": "Título do capítulo",
+      "timestamp": null,
+      "figura": "",
+      "legenda": "Ilustração conceitual específica do tema, com legenda informativa.",
+      "paragrafos": [
+        "O primeiro parágrafo contextualiza o assunto abordado no trecho correspondente do vídeo. Desenvolve a questão, expõe o argumento e identifica as afirmações que exigem fundamentação científica.",
+        "O segundo parágrafo articula a literatura, diferencia evidências de hipóteses e esclarece as condições de validade das conclusões. Quando aplicável, introduz a referência numerada [1]."
+      ]
+    }
+  ],
+  "erratas": [],
+  "referencias": [
+    {
+      "descricao": "SANTOS-PEREIRA, O. L. Pensamentos Aleatórios, EP 01. Material complementar ilustrado. Referência visual deste modelo.",
+      "url": "https://github.com/ozsp12/pensamentos_aleatorios/blob/main/ep_01/Pensamentos_Aleatorios_EP01.pdf"
+    }
+  ],
+  "data_consulta": ""
+}
